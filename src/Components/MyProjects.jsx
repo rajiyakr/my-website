@@ -24,7 +24,7 @@ const MyProjects = () => {
     {
       id: 3,
       title: "Field Service Solution",
-      description: "End-to-end field service management system. Includes service requesting, Document tracking, Image CRUD functionalities,and mobile-first design for on-field teams.",
+      description: "End-to-end field service management system. Includes service requesting, Document tracking, Image CRUD functionalities, and mobile-first design for on-field teams.",
       tech: ["ASP.NET Core MVC", "EF Core","SQL Server", "ASP.NET Core Identity", "API Integration", "Bootstrap"],
       github: "https://github.com/rajiyakr/FieldServiceApp",
       image: "📍",

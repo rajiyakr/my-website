@@ -1,4 +1,5 @@
 
+import { Link } from "react-router-dom";
 const Home = () => {
   return (
  
@@ -20,9 +21,13 @@ const Home = () => {
         >
           Download CV
         </a>
-        <a href="/contact" class="btn btn-light btn-lg ms-3" role="button">Get in Touch</a>
-        <a href="/projects" class="btn btn-light btn-lg ms-3" role="button">View Projects</a>
-        
+        <Link to="/contact" className="btn btn-light btn-lg ms-3" role="button">
+  Get in Touch
+</Link>
+
+<Link to="/projects" className="btn btn-light btn-lg ms-3" role="button">
+  View Projects
+</Link>
       </div>
     </div>
         </div>
